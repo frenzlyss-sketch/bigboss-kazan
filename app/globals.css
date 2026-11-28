@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --bg-carbon: #0D0F12;
+  --bg-panel: #15181E;
+  --ink-primary: #F8FAFC;
+  --ink-muted: #94A3B8;
+  --crimson: #E11D48;
+  --border-steel: #262B35;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-carbon);
+  color: var(--ink-primary);
+}
+
+body {
+  background-color: var(--bg-carbon);
+  color: var(--ink-primary);
+  font-family: var(--font-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display), "Syne", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
