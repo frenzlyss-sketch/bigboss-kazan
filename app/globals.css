@@ -1,31 +1,34 @@
 @import "tailwindcss";
 
 :root {
-  --bg-carbon: #0D0F12;
-  --bg-panel: #15181E;
-  --ink-primary: #F8FAFC;
-  --ink-muted: #94A3B8;
-  --crimson: #E11D48;
-  --border-steel: #262B35;
+  --bg-concrete: #EBECEE;
+  --bg-gallery: #F7F7F8;
+  --bg-gunmetal: #1E2023;
+  --ink-primary: #1B1D20;
+  --ink-muted: #5B6068;
+  --cognac: #A95A32;
+  --cognac-deep: #8F4824;
+  --petrol-steel: #2A4452;
+  --border-stone: #D4D6DA;
 }
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--bg-carbon);
+  background-color: var(--bg-concrete);
   color: var(--ink-primary);
 }
 
 body {
-  background-color: var(--bg-carbon);
+  background-color: var(--bg-concrete);
   color: var(--ink-primary);
-  font-family: var(--font-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-sans), "Golos Text", -apple-system, BlinkMacSystemFont, sans-serif;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
 .font-display {
-  font-family: var(--font-display), "Syne", sans-serif;
+  font-family: var(--font-display), "Unbounded", sans-serif;
 }
 
 .tabular-nums {
